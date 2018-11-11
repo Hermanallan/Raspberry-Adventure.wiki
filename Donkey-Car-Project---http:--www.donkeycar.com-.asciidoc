@@ -1,0 +1,2 @@
+The Donkey Car Project is an opensource DIY self driving platform for small scale cars. 
+RC CAR  +  Raspberry Pi + Python (tornado, keras, tensorflow, opencv, ....) 
